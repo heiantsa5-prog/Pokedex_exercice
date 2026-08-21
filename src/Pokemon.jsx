@@ -1,14 +1,17 @@
 import { useState, useEffect } from "react";
 
 function Pokemon(props) {
-    const {id, name } = props;
-     const imageUrl = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`;
+    const { id, name, image } = props;
     
     return (
-        <div>
+        <div className="pokemon-card">
             <p>ID : {id}</p>
             <p>NAME : {name}</p>
-            <img src={imageUrl} alt={name} />
+            {image ? (
+                <img src={image} alt={name} />
+            ) : (
+                <p>Chargement...</p>
+            )}
         </div>
     );
 }
