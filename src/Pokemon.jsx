@@ -7,11 +7,7 @@ function Pokemon(props) {
         <div className="pokemon-card">
             <p>ID : {id}</p>
             <p>NAME : {name}</p>
-            {image ? (
-                <img src={image} alt={name} />
-            ) : (
-                <p>Chargement...</p>
-            )}
+            <img src={image} alt={name} />
         </div>
     );
 }
